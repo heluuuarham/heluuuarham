@@ -1,16 +1,26 @@
-## Hi there 👋
+# > Arham Shakeel
 
-<!--
-**heluuuarham/heluuuarham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring CS undergrad · Karachi, Pakistan**
 
-Here are some ideas to get you started:
+I build things with Python, design on the side, and I'm working toward a career in Cybersecurity, AI and data. one project at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## $ currently
+
+- 🎓 Studying for BCS
+- 🐍 Working through a structured 4-year AI Future Leaders curriculum (Python → data → GenAI → AI apps)
+- 📈 Building projects with Python
+- ⚙️ Exploring workflow automation with **n8n**
+
+## $ skills
+
+`Python` `C` `Git` `GitHub` `Graphic Design` `Video Editing` `Social Media`
+
+## $ projects
+
+Repos are coming soon. First ones in the pipeline:
+
+- PSX Intelligence Dashboard
+- Student Management System (Python)
+- n8n automation workflows
